@@ -149,13 +149,34 @@ main > section {
    ========================================================== */
 
 /* F1: Header layout */
-
+.site-header {
+  display: flex;
+  padding-top: 16px; 
+  padding-bottom: 24px;
+  padding-right: 24px;
+  padding-left: 24px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 450px;
+}
 
 /* F2: Nav links */
-
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap:nowrap;
+}
 
 /* F3: Card row */
-
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  align-items: center;
+  align-items: stretch;
+}
 
 /* ==========================================================
    PART 3: GRID
