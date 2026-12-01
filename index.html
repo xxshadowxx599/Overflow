@@ -3,51 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Upcoming events from the Web Design Club.">
-  <title>Web Design Club</title>
+  <meta name="description" content="The Web Design Club Winter Showcase: featured projects, a CSS art gallery, and the event schedule.">
+  <title>Winter Showcase | Web Design Club</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Site header -->
+  <!-- Header: sticky (Review) and laid out with Flexbox (Flexbox F1, F2) -->
   <header class="site-header">
-    <h1>Web Design Club</h1>
-    <p class="tagline">We build the web, one box at a time.</p>
+    <a href="#" class="logo">Web Design Club</a>
+    <nav class="main-nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#schedule">Schedule</a>
+    </nav>
   </header>
 
   <main>
-    <!-- Event cards: you will style these in Block 1 -->
-    <section class="events" id="events">
-      <h2>Upcoming Events</h2>
 
-      <article class="card">
-        <h3>CSS Art Night</h3>
-        <p class="card-date">Thursday, Nov. 19 in Room 214</p>
-        <p>Draw a picture using nothing but HTML boxes and CSS. Bring an idea; we'll bring the snacks.</p>
-        <a href="#" class="card-link">Save my spot</a>
-      </article>
-
-      <article class="card">
-        <h3>Portfolio Review</h3>
-        <p class="card-date">Tuesday, Dec. 1 in the Library</p>
-        <p>Show one page you're proud of and get feedback from club officers and a local designer.</p>
-        <a href="#" class="card-link">Save my spot</a>
-      </article>
-
-      <article class="card">
-        <h3>Hackathon Prep</h3>
-        <p class="card-date">Friday, Dec. 11 in Room 214</p>
-        <p>Form teams, pick a problem, and sketch a plan for the spring hackathon.</p>
-        <a href="#" class="card-link">Save my spot</a>
-      </article>
-
-      <article class="card">
-        <h3>Guest Speaker: A Day in UX</h3>
-        <p class="card-date">Wednesday, Jan. 13 in the Auditorium</p>
-        <p>A working UX designer walks through a real project from first sketch to launch.</p>
-        <a href="#" class="card-link">Save my spot</a>
-      </article>
+    <!-- About: floated poster (Review R4) -->
+    <section class="about" id="about">
+      <h1>Winter Showcase</h1>
+      <img src="img/poster.svg" alt="Showcase poster with overlapping colored squares" class="poster" width="200" height="260">
+      <p>Every December, the Web Design Club shows off what members built this semester. Families, teachers, and local designers are invited.</p>
+      <p>This year's showcase has six featured projects and a gallery of CSS art.</p>
     </section>
+
+    <!-- Projects: box model cards (Review R2), a badge (Review R5), laid out with Flexbox (F3) -->
+    <section class="projects" id="projects">
+      <h2>Featured Projects</h2>
+      <div class="card-row">
+        <article class="card">
+          <span class="badge">Winner</span>
+          <h3>Pixel Pet Shelter</h3>
+          <p class="maker">by Jordan K.</p>
+          <p>A pet adoption site where every animal is drawn with CSS.</p>
+        </article>
+        <article class="card">
+          <h3>Bus Stop Buddy</h3>
+          <p class="maker">by Priya S.</p>
+          <p>Shows the next three buses for every stop near school.</p>
+        </article>
+        <article class="card">
+          <h3>Lunch Line Live</h3>
+          <p class="maker">by Marcus T.</p>
+          <p>Today's cafeteria menu with allergy labels and a line-length meter.</p>
+        </article>
+        <article class="card">
+          <h3>Study Sprint</h3>
+          <p class="maker">by Elena R.</p>
+          <p>A focus timer that turns finished study sessions into a growing pixel garden.</p>
+        </article>
+        <article class="card">
+          <h3>Thrift Map</h3>
+          <p class="maker">by Sam L.</p>
+          <p>A map of local thrift stores with reviews from students.</p>
+        </article>
+        <article class="card">
+          <h3>Club Hub</h3>
+          <p class="maker">by Ava M.</p>
+          <p>One page that lists every club at school, when it meets, and who to ask.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery: laid out with Grid (Grid G1) -->
+    <section class="gallery" id="gallery">
+      <h2>CSS Art Gallery</h2>
+      <div class="gallery-grid">
+        <figure class="tile">
+          <img src="img/art-1.svg" alt="Four nested colored squares" width="300" height="300">
+          <figcaption>Box Model Sunset</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-2.svg" alt="Three nested circles on navy" width="300" height="300">
+          <figcaption>Target Practice</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-3.svg" alt="Five vertical colored stripes" width="300" height="300">
+          <figcaption>Column Study</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-4.svg" alt="A three by three grid of rounded squares" width="300" height="300">
+          <figcaption>Nine Boxes</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-5.svg" alt="Two navy mountains under a yellow sun" width="300" height="300">
+          <figcaption>Snow Peak</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-6.svg" alt="Six rounded square outlines nested inside each other" width="300" height="300">
+          <figcaption>Ripple</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Schedule: fixed-height box with overflow (Review R3) -->
+    <section class="schedule" id="schedule">
+      <h2>Showcase Schedule</h2>
+      <div class="schedule-box">
+        <ul>
+          <li><b>5:00</b> Doors open and sign-in</li>
+          <li><b>5:15</b> Welcome from the club president</li>
+          <li><b>5:30</b> Project demos, round one</li>
+          <li><b>6:00</b> CSS art gallery walk</li>
+          <li><b>6:20</b> Snack break</li>
+          <li><b>6:35</b> Project demos, round two</li>
+          <li><b>7:00</b> Guest designer feedback panel</li>
+          <li><b>7:30</b> Awards</li>
+          <li><b>7:45</b> Group photo and cleanup</li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
