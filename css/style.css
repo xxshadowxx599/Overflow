@@ -183,8 +183,14 @@ main > section {
    ========================================================== */
 
 /* G1: Gallery grid */
-
-
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.tile {
+  margin: 0;
+}
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
